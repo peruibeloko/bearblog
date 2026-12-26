@@ -14,8 +14,9 @@
     --code-background-color: var(--bg);
     --code-color: var(--fg1);
     --blockquote-color: var(--bg);
+    --blockquote-text-color: var(--gray);
     --bold-color: var(--yellow);
-    --italic-color: var(--blue);
+    --italic-color: var(--orange);
 }
 
 body {
@@ -121,9 +122,9 @@ code {
 
 blockquote {
     background-color: var(--blockquote-color);
-    border-top: 1px solid var(--heading-color);
-    border-bottom: 1px solid var(--heading-color);
-    color: var(--text-color);
+    border-top: 1px solid var(--blockquote-text-color);
+    border-bottom: 1px solid var(--blockquote-text-color);
+    color: var(--blockquote-text-color);
     padding: 20px;
     font-style: italic;
     margin-left: 0px;
