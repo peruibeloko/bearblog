@@ -12,8 +12,10 @@
     --link-color: var(--red);
     --visited-color: var(--red_dim);
     --code-background-color: var(--bg);
-    --code-color: var(--bg_h);
+    --code-color: var(--fg1);
     --blockquote-color: var(--bg);
+    --bold-color: var(--yellow);
+    --italic-color: var(--blue);
 }
 
 body {
@@ -80,7 +82,7 @@ nav a {
 
 strong,
 b {
-    color: var(--heading-color);
+    color: var(--bold-color);
 }
 
 button {
