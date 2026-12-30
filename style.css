@@ -204,6 +204,26 @@ td {
     padding: 10px;
 }
 
+div.post-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+a.previous-post::before,
+a.next-post::before {
+  font-size: var(--font-scale);
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+a.previous-post::before {
+  content: "← " attr(title);
+}
+
+a.next-post::before {
+  content: attr(title) " →";
+}
+
 @media only screen and (max-width:767px) {
     main {
         padding: 20px;
